@@ -1,0 +1,25 @@
+{
+  "name": "sinhala-mkv-translator",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Safe local MKV subtitle extraction, Codex translation, validation, and remux workflow",
+  "scripts": {
+    "preflight": "node scripts/preflight.mjs",
+    "inspect": "node scripts/inspect-mkv.mjs",
+    "extract": "node scripts/extract-subtitles.mjs",
+    "batches:create": "node scripts/create-batches.mjs",
+    "batches:record": "node scripts/record-batch.mjs",
+    "batches:merge": "node scripts/merge-batches.mjs",
+    "validate:srt": "node scripts/validate-srt.mjs",
+    "review": "node scripts/record-review.mjs",
+    "remux": "node scripts/remux-mkv.mjs",
+    "validate:mkv": "node scripts/validate-mkv.mjs",
+    "finalize": "node scripts/finalize-mkv.mjs",
+    "cleanup": "node scripts/cleanup.mjs",
+    "test": "node scripts/run-tests.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

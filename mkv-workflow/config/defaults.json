@@ -1,0 +1,10 @@
+{
+  "batchSize": 75,
+  "contextBefore": 15,
+  "contextAfter": 15,
+  "minimumFreeSpaceBytes": 1073741824,
+  "freeSpaceFileSizeRatio": 0.05,
+  "maximumCharactersPerLineWarning": 48,
+  "maximumCharactersPerSecondWarning": 25,
+  "allowedContainerDurationDifferenceSeconds": 1
+}

@@ -1,5 +1,11 @@
 # AI Subtitle Translator
 
+## Native MKV workflow
+
+For the local MKV-to-Sinhala workflow that does not call a translation service or require an API key, see [mkv-workflow/README.md](mkv-workflow/README.md). It uses MKVToolNix and Codex-managed translation batches, and preserves the original movie path behind validation gates.
+
+The browser-only SRT page described below remains a separate existing tool and continues to use Gemini.
+
 A simple, browser-based AI subtitle translator that leverages Google Gemini AI models to translate English `.srt` subtitle files into Sinhala.
 
 ## Features
